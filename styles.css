@@ -212,6 +212,11 @@ a {
   position: relative;
 }
 
+.hero-copy {
+  position: relative;
+  z-index: 2;
+}
+
 .hero-panel::after {
   content: "";
   position: absolute;
@@ -254,6 +259,10 @@ h1 {
   line-height: 1.62;
 }
 
+.page-subtitle.is-hidden {
+  display: none;
+}
+
 .hero-badges {
   margin-top: 18px;
   display: flex;
@@ -286,8 +295,117 @@ h1 {
   box-shadow: 0 16px 40px rgba(4, 10, 18, 0.62);
 }
 
+.hero-panel.is-blog-hero {
+  grid-template-columns: minmax(0, 1fr);
+  min-height: clamp(260px, 30vw, 360px);
+  align-items: end;
+}
+
+.hero-panel.is-blog-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    180deg,
+    rgba(9, 18, 30, 0.08) 0%,
+    rgba(8, 16, 28, 0.2) 50%,
+    rgba(8, 16, 28, 0.42) 100%
+  );
+}
+
+.hero-panel.is-blog-post .hero-copy {
+  display: none;
+}
+
+.hero-panel.is-blog-hero .hero-visual {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-panel.is-blog-hero .hero-visual img {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  margin-left: 0;
+  aspect-ratio: auto;
+  border-radius: 0;
+  border: 0;
+  box-shadow: none;
+  object-fit: cover;
+  filter: saturate(0.88) contrast(1.08);
+}
+
+.hero-panel.is-blog-route .route-label {
+  border-color: rgba(244, 162, 97, 0.5);
+  color: var(--orange-soft);
+}
+
+.hero-panel.is-blog-route .hero-badges {
+  display: none;
+}
+
 .content-card {
   padding: clamp(20px, 2.6vw, 34px);
+}
+
+.content-card.blog-post {
+  background: linear-gradient(180deg, rgba(244, 248, 255, 0.98) 0%, rgba(237, 244, 252, 0.98) 100%);
+  border-color: rgba(156, 180, 214, 0.5);
+}
+
+.content-card.blog-post > * {
+  max-width: 72ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.content-card.blog-post h1 {
+  margin-top: 0.35rem;
+  color: #12263d;
+  line-height: 1.22;
+  text-wrap: balance;
+}
+
+.content-card.blog-post h2 {
+  color: #1b3552;
+  margin-top: 2.1rem;
+}
+
+.content-card.blog-post h3 {
+  color: #234567;
+}
+
+.content-card.blog-post blockquote {
+  border-left-color: #3f78af;
+  background: rgba(209, 225, 245, 0.6);
+  border-radius: 10px;
+  padding: 12px 14px;
+  color: #1f3a58;
+}
+
+.content-card.blog-post p,
+.content-card.blog-post li {
+  color: #223a55;
+  font-size: 1.07rem;
+  line-height: 1.9;
+}
+
+.content-card.blog-post ul,
+.content-card.blog-post ol {
+  padding-left: 1.4rem;
+  margin-top: 0.8rem;
+  margin-bottom: 1.1rem;
+}
+
+.content-card.blog-post li + li {
+  margin-top: 0.65rem;
+}
+
+.content-card.blog-post a {
+  color: #0f5f9f;
+  text-decoration-thickness: 2px;
 }
 
 .content-card h1 {

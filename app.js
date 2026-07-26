@@ -67,6 +67,29 @@ const pageCatalog = [
     aliases: ["-kiara-usage", "-kiara-usage.md", "-kiara usage.md", "kiara-usage"]
   },
   {
+    route: "/blog",
+    file: "09-blog.md",
+    label: "Blog Posts",
+    subtitle: "Stories and practical lessons on AI, digital trust, and product leadership.",
+    aliases: ["09-blog.md", "blog.md"]
+  },
+  {
+    route: "/blog/monroe-police-digital-safety",
+    file: "BlogContent/Police/MonroePD.txt",
+    label: "Blog Post",
+    subtitle: "",
+    heroVariant: "banner",
+    heroImage: "BlogContent/Police/Designer (14).png",
+    heroAlt: "Digital safety themed hero banner",
+    useContentTitle: true,
+    aliases: [
+      "BlogContent/Police/MonroePD.txt",
+      "monroepd.txt",
+      "monroepd",
+      "monroe-police-digital-safety"
+    ]
+  },
+  {
     route: "/publications",
     file: "08-publications.md",
     label: "Research and Publications",
@@ -94,8 +117,15 @@ const nodes = {
   routeLabel: document.getElementById("route-label"),
   pageTitle: document.getElementById("page-title"),
   pageSubtitle: document.getElementById("page-subtitle"),
+  heroPanel: document.getElementById("hero-panel"),
+  heroImage: document.getElementById("hero-image"),
   menuToggle: document.getElementById("menu-toggle"),
   sidebar: document.getElementById("sidebar")
+};
+
+const defaultHero = {
+  src: "profilePics/p1.jpg",
+  alt: "Anuj Kapoor headshot"
 };
 
 const cache = new Map();
@@ -137,17 +167,24 @@ function getRouteFromHash() {
 }
 
 async function fetchMarkdown(fileName) {
-  if (cache.has(fileName)) {
+  const bypassCache = /(^|\/)blogcontent\//i.test(fileName);
+  if (!bypassCache && cache.has(fileName)) {
     return cache.get(fileName);
   }
 
-  const response = await fetch(fileName, { cache: "no-cache" });
+  const requestUrl = bypassCache
+    ? `${fileName}${fileName.includes("?") ? "&" : "?"}v=${Date.now()}`
+    : fileName;
+
+  const response = await fetch(requestUrl, { cache: bypassCache ? "no-store" : "no-cache" });
   if (!response.ok) {
     throw new Error(`Could not load ${fileName}`);
   }
 
   const markdown = await response.text();
-  cache.set(fileName, markdown);
+  if (!bypassCache) {
+    cache.set(fileName, markdown);
+  }
   return markdown;
 }
 
@@ -250,6 +287,33 @@ function animateContent() {
   });
 }
 
+function extractFirstLineTitle(markdown) {
+  const firstLine = markdown
+    .split(/\r?\n/)
+    .find((line) => line.trim().length > 0);
+
+  if (!firstLine) {
+    return "";
+  }
+
+  return firstLine.replace(/^#+\s*/, "").trim();
+}
+
+function applyHeroVariant(page) {
+  const isBlogPage = page.route.startsWith("/blog/");
+  const isBanner = page.heroVariant === "banner";
+  const heroSource = page.heroImage || defaultHero.src;
+  const heroAlt = page.heroAlt || defaultHero.alt;
+
+  nodes.heroPanel.classList.toggle("is-blog-post", isBlogPage);
+  nodes.heroPanel.classList.toggle("is-blog-route", isBlogPage);
+  nodes.heroPanel.classList.toggle("is-blog-hero", isBanner);
+  nodes.content.classList.toggle("blog-post", isBlogPage);
+  nodes.pageSubtitle.classList.toggle("is-hidden", isBlogPage && !page.subtitle);
+  nodes.heroImage.src = heroSource;
+  nodes.heroImage.alt = heroAlt;
+}
+
 async function renderRoute(route) {
   const page = routeMap.get(route) || routeMap.get("/");
   if (!page) {
@@ -258,12 +322,20 @@ async function renderRoute(route) {
 
   nodes.content.innerHTML = '<p class="loading">Loading content...</p>';
   nodes.routeLabel.textContent = page.route === "/" ? "Public Portfolio" : "Portfolio Section";
+  if (page.route === "/blog") {
+    nodes.routeLabel.textContent = "Blog";
+  }
+  if (page.route.startsWith("/blog/")) {
+    nodes.routeLabel.textContent = "Blog Post";
+  }
   nodes.pageTitle.textContent = page.label;
   nodes.pageSubtitle.textContent = page.subtitle;
+  applyHeroVariant(page);
 
   try {
     const rawMarkdown = await fetchMarkdown(page.file);
     const { frontMatter, markdown } = stripFrontMatter(rawMarkdown);
+    const derivedTitle = page.useContentTitle ? extractFirstLineTitle(markdown) : "";
     const parsedHtml = marked.parse(markdown, {
       gfm: true,
       breaks: false,
@@ -271,7 +343,7 @@ async function renderRoute(route) {
       headerIds: true
     });
 
-    nodes.pageTitle.textContent = frontMatter.title || page.label;
+    nodes.pageTitle.textContent = frontMatter.title || derivedTitle || page.label;
     nodes.pageSubtitle.textContent = frontMatter.description || page.subtitle;
 
     const cleanHtml = DOMPurify.sanitize(parsedHtml);
