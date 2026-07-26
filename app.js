@@ -114,6 +114,7 @@ const pageCatalog = [
 
 const nodes = {
   content: document.getElementById("content"),
+  blogToc: document.getElementById("blog-toc"),
   routeLabel: document.getElementById("route-label"),
   pageTitle: document.getElementById("page-title"),
   pageSubtitle: document.getElementById("page-subtitle"),
@@ -121,11 +122,6 @@ const nodes = {
   heroImage: document.getElementById("hero-image"),
   menuToggle: document.getElementById("menu-toggle"),
   sidebar: document.getElementById("sidebar")
-};
-
-const defaultHero = {
-  src: "profilePics/p1.jpg",
-  alt: "Anuj Kapoor headshot"
 };
 
 const cache = new Map();
@@ -287,6 +283,101 @@ function animateContent() {
   });
 }
 
+function slugifyHeading(value) {
+  return value
+    .toLowerCase()
+    .trim()
+    .replace(/["'.,:;!?()\[\]{}]/g, "")
+    .replace(/\s+/g, "-");
+}
+
+function ensureHeadingIds(headings) {
+  const used = new Set();
+
+  for (const heading of headings) {
+    let candidate = heading.id || slugifyHeading(heading.textContent || "");
+    if (!candidate) {
+      continue;
+    }
+
+    let suffix = 1;
+    const base = candidate;
+    while (used.has(candidate)) {
+      candidate = `${base}-${suffix++}`;
+    }
+
+    heading.id = candidate;
+    used.add(candidate);
+  }
+}
+
+function renderBlogToc(route) {
+  const isBlogPost = route.startsWith("/blog/");
+  nodes.blogToc.classList.toggle("is-visible", isBlogPost);
+
+  if (!isBlogPost) {
+    nodes.blogToc.innerHTML = "";
+    return;
+  }
+
+  const allHeadings = Array.from(nodes.content.querySelectorAll("h1, h2, h3"));
+  const headings = allHeadings.filter((heading, index) => {
+    if (index === 0 && heading.tagName.toLowerCase() === "h1") {
+      return false;
+    }
+    return true;
+  });
+  ensureHeadingIds(headings);
+
+  if (!headings.length) {
+    nodes.blogToc.innerHTML = "";
+    nodes.blogToc.classList.remove("is-visible");
+    return;
+  }
+
+  const links = headings
+    .map((heading) => {
+      const tagName = heading.tagName.toLowerCase();
+      const levelClass = tagName === "h3" ? "toc-item toc-item-sub" : "toc-item";
+      return `<a class="${levelClass}" href="#${route}" data-target-id="${heading.id}">${heading.textContent || "Section"}</a>`;
+    })
+    .join("");
+
+  nodes.blogToc.innerHTML = `
+    <p class="toc-title">On This Page</p>
+    <nav class="toc-links" aria-label="Blog post sections">${links}</nav>
+  `;
+}
+
+function initBlogTocNavigation() {
+  nodes.blogToc.addEventListener("click", (event) => {
+    const link = event.target.closest("a[data-target-id]");
+    if (!link) {
+      return;
+    }
+
+    event.preventDefault();
+
+    const targetId = link.dataset.targetId;
+    const section = targetId ? document.getElementById(targetId) : null;
+    if (!section) {
+      return;
+    }
+
+    const topOffset = 94;
+    const targetTop = section.getBoundingClientRect().top + window.scrollY - topOffset;
+    window.scrollTo({
+      top: Math.max(0, targetTop),
+      behavior: "smooth"
+    });
+
+    const tocLinks = nodes.blogToc.querySelectorAll("a[data-target-id]");
+    for (const tocLink of tocLinks) {
+      tocLink.classList.toggle("active", tocLink === link);
+    }
+  });
+}
+
 function extractFirstLineTitle(markdown) {
   const firstLine = markdown
     .split(/\r?\n/)
@@ -302,16 +393,25 @@ function extractFirstLineTitle(markdown) {
 function applyHeroVariant(page) {
   const isBlogPage = page.route.startsWith("/blog/");
   const isBanner = page.heroVariant === "banner";
-  const heroSource = page.heroImage || defaultHero.src;
-  const heroAlt = page.heroAlt || defaultHero.alt;
+  const showHeroImage = Boolean(page.heroImage);
+  const heroSource = page.heroImage ? encodeURI(page.heroImage) : "";
+  const heroAlt = page.heroAlt || "";
 
+  document.body.classList.toggle("reading-mode", isBlogPage);
   nodes.heroPanel.classList.toggle("is-blog-post", isBlogPage);
   nodes.heroPanel.classList.toggle("is-blog-route", isBlogPage);
   nodes.heroPanel.classList.toggle("is-blog-hero", isBanner);
+  nodes.heroPanel.classList.toggle("has-hero-image", showHeroImage);
   nodes.content.classList.toggle("blog-post", isBlogPage);
   nodes.pageSubtitle.classList.toggle("is-hidden", isBlogPage && !page.subtitle);
-  nodes.heroImage.src = heroSource;
-  nodes.heroImage.alt = heroAlt;
+
+  if (showHeroImage) {
+    nodes.heroImage.src = heroSource;
+    nodes.heroImage.alt = heroAlt;
+  } else {
+    nodes.heroImage.removeAttribute("src");
+    nodes.heroImage.alt = "";
+  }
 }
 
 async function renderRoute(route) {
@@ -321,6 +421,8 @@ async function renderRoute(route) {
   }
 
   nodes.content.innerHTML = '<p class="loading">Loading content...</p>';
+  nodes.blogToc.innerHTML = "";
+  nodes.blogToc.classList.remove("is-visible");
   nodes.routeLabel.textContent = page.route === "/" ? "Public Portfolio" : "Portfolio Section";
   if (page.route === "/blog") {
     nodes.routeLabel.textContent = "Blog";
@@ -350,6 +452,7 @@ async function renderRoute(route) {
     nodes.content.innerHTML = cleanHtml;
     rewriteAnchorLinks(nodes.content);
     enhanceEmbeds(nodes.content);
+    renderBlogToc(page.route);
     activateSidebar(page.route);
     animateContent();
   } catch (error) {
@@ -384,6 +487,7 @@ function bootstrap() {
     window.location.hash = "#/";
   }
 
+  initBlogTocNavigation();
   initMobileMenu();
   window.addEventListener("hashchange", onRouteChange);
   onRouteChange();
