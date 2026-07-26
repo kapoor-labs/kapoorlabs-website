@@ -5,6 +5,8 @@ const pageCatalog = [
     label: "Home",
     subtitle:
       "Building AI products that turn customer pain into scalable support, search, and automation experiences.",
+    heroImage: "profilePics/p1.jpg",
+    heroAlt: "Portrait of Anuj Kapoor",
     aliases: ["01-home.md", "home.md"]
   },
   {
