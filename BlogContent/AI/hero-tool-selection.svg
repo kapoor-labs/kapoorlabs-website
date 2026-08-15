@@ -1,0 +1,80 @@
+<svg width="1600" height="720" viewBox="0 0 1600 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Tool selection hero banner</title>
+  <desc id="desc">Abstract banner illustrating tool overload and focused tool design for enterprise AI agents.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f1a2b"/>
+      <stop offset="0.52" stop-color="#1f3552"/>
+      <stop offset="1" stop-color="#2a4d6a"/>
+    </linearGradient>
+
+    <radialGradient id="warm" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1280 110) rotate(137) scale(540 360)">
+      <stop stop-color="#F4A261" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#F4A261" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="cool" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 640) rotate(-22) scale(640 300)">
+      <stop stop-color="#7ACFD6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7ACFD6" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="softShadow" x="0" y="0" width="1600" height="720" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#06101c" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="720" fill="url(#bg)"/>
+  <rect width="1600" height="720" fill="url(#warm)"/>
+  <rect width="1600" height="720" fill="url(#cool)"/>
+
+  <g opacity="0.22">
+    <path d="M0 100H1600" stroke="#A9C1D9" stroke-width="1"/>
+    <path d="M0 180H1600" stroke="#A9C1D9" stroke-width="1"/>
+    <path d="M0 260H1600" stroke="#A9C1D9" stroke-width="1"/>
+    <path d="M0 340H1600" stroke="#A9C1D9" stroke-width="1"/>
+    <path d="M0 420H1600" stroke="#A9C1D9" stroke-width="1"/>
+    <path d="M0 500H1600" stroke="#A9C1D9" stroke-width="1"/>
+    <path d="M0 580H1600" stroke="#A9C1D9" stroke-width="1"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <rect x="860" y="124" width="640" height="470" rx="26" fill="#0E1726" fill-opacity="0.5" stroke="#8DA8C2" stroke-opacity="0.35"/>
+
+    <rect x="902" y="170" width="255" height="66" rx="14" fill="#20344E" stroke="#8CA9C5" stroke-opacity="0.4"/>
+    <text x="930" y="211" fill="#CFE3F6" font-family="'JetBrains Mono', 'Segoe UI', sans-serif" font-size="24">getOrderData</text>
+
+    <rect x="1192" y="170" width="255" height="66" rx="14" fill="#20344E" stroke="#8CA9C5" stroke-opacity="0.4"/>
+    <text x="1221" y="211" fill="#CFE3F6" font-family="'JetBrains Mono', 'Segoe UI', sans-serif" font-size="24">manageOrder</text>
+
+    <rect x="902" y="259" width="255" height="66" rx="14" fill="#20344E" stroke="#8CA9C5" stroke-opacity="0.4"/>
+    <text x="928" y="300" fill="#CFE3F6" font-family="'JetBrains Mono', 'Segoe UI', sans-serif" font-size="24">setAddress</text>
+
+    <rect x="1192" y="259" width="255" height="66" rx="14" fill="#20344E" stroke="#8CA9C5" stroke-opacity="0.4"/>
+    <text x="1225" y="300" fill="#CFE3F6" font-family="'JetBrains Mono', 'Segoe UI', sans-serif" font-size="24">flagPriority</text>
+
+    <rect x="902" y="348" width="255" height="66" rx="14" fill="#20344E" stroke="#8CA9C5" stroke-opacity="0.4"/>
+    <text x="931" y="389" fill="#CFE3F6" font-family="'JetBrains Mono', 'Segoe UI', sans-serif" font-size="24">cancelShip</text>
+
+    <rect x="1192" y="348" width="255" height="66" rx="14" fill="#20344E" stroke="#8CA9C5" stroke-opacity="0.4"/>
+    <text x="1232" y="389" fill="#CFE3F6" font-family="'JetBrains Mono', 'Segoe UI', sans-serif" font-size="24">issueRefund</text>
+
+    <rect x="1018" y="460" width="312" height="92" rx="16" fill="#17314A" stroke="#7ACFD6" stroke-width="2"/>
+    <text x="1060" y="501" fill="#ECF6FF" font-family="'JetBrains Mono', 'Segoe UI', sans-serif" font-size="24">lookup_order</text>
+    <text x="1060" y="530" fill="#A8D5DF" font-family="'JetBrains Mono', 'Segoe UI', sans-serif" font-size="19">read-only, scoped</text>
+
+    <path d="M1140 430V456" stroke="#7ACFD6" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="1140" cy="420" r="8" fill="#F4A261"/>
+  </g>
+
+  <g>
+    <text x="110" y="244" fill="#F5F8FE" font-family="'Merriweather', Georgia, serif" font-size="66" font-weight="700">Your Agent Has 40 Tools</text>
+    <text x="110" y="316" fill="#F5F8FE" font-family="'Merriweather', Georgia, serif" font-size="66" font-weight="700">It Keeps Picking the Wrong One</text>
+
+    <text x="112" y="388" fill="#C3D4E8" font-family="'Instrument Sans', 'Segoe UI', sans-serif" font-size="31">Reduce tool surface. Increase decision clarity.</text>
+
+    <rect x="110" y="435" width="520" height="70" rx="35" fill="#14253A" stroke="#7ACFD6" stroke-opacity="0.55"/>
+    <circle cx="147" cy="470" r="10" fill="#F4A261"/>
+    <text x="172" y="480" fill="#E6F1FD" font-family="'Instrument Sans', 'Segoe UI', sans-serif" font-size="28">Tasks over endpoints</text>
+  </g>
+</svg>

@@ -76,6 +76,37 @@ const pageCatalog = [
     aliases: ["09-blog.md", "blog.md"]
   },
   {
+    route: "/blog/your-agent-has-40-tools",
+    file: "BlogContent/AI/YourAgentHas40Tools.md",
+    label: "Blog Post",
+    subtitle: "",
+    heroVariant: "banner",
+    heroImage: "BlogContent/AI/hero-tool-selection.svg",
+    heroAlt: "Abstract banner about reducing AI agent tool overload",
+    useContentTitle: true,
+    aliases: [
+      "BlogContent/AI/YourAgentHas40Tools.md",
+      "youragenthas40tools.md",
+      "your-agent-has-40-tools"
+    ]
+  },
+  {
+    route: "/blog/ai-agent-gaslighting-multi-agent-cost",
+    file: "BlogContent/AI/AIAgentGaslightingMultiAgentCost.md",
+    label: "Blog Post",
+    subtitle: "",
+    heroVariant: "banner",
+    heroImage: "BlogContent/AI/ai-agent-gaslighting-featured.png",
+    heroAlt: "AI agent context isolation and multi-agent token cost visual",
+    useContentTitle: true,
+    aliases: [
+      "BlogContent/AI/AIAgentGaslightingMultiAgentCost.md",
+      "aiagentgaslightingmultiagentcost.md",
+      "ai-agent-gaslighting-multi-agent-cost",
+      "your-ai-agent-is-gaslighting-itself-and-your-multi-agent-fix-might-cost-15-more"
+    ]
+  },
+  {
     route: "/blog/monroe-police-digital-safety",
     file: "BlogContent/Police/MonroePD.txt",
     label: "Blog Post",
