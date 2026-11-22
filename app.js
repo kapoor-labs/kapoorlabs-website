@@ -62,6 +62,13 @@ const pageCatalog = [
     aliases: ["07-project-agent-alina.md", "project-agent-alina.md"]
   },
   {
+    route: "/projects/flex-travel",
+    file: "12-project-flex-travel.md",
+    label: "FLEX Travel",
+    subtitle: "Flexible travel recommendations that lifted Priceline bookings.",
+    aliases: ["12-project-flex-travel.md", "project-flex-travel.md"]
+  },
+  {
     route: "/projects/kiara-usage",
     file: "-kiara-usage",
     label: "Kiara Usage Guide",
@@ -154,7 +161,7 @@ const nodes = {
   heroPanel: document.getElementById("hero-panel"),
   heroImage: document.getElementById("hero-image"),
   menuToggle: document.getElementById("menu-toggle"),
-  sidebar: document.getElementById("sidebar")
+  siteNav: document.getElementById("site-nav")
 };
 
 const cache = new Map();
@@ -302,10 +309,20 @@ function enhanceEmbeds(scope) {
   }
 }
 
-function activateSidebar(route) {
-  const links = nodes.sidebar.querySelectorAll("a[data-route]");
+function activateNav(route) {
+  const links = nodes.siteNav.querySelectorAll("a[data-route]");
   for (const link of links) {
-    link.classList.toggle("active", link.dataset.route === route);
+    const isActive = link.dataset.route === route;
+    link.classList.toggle("active", isActive);
+    if (isActive) {
+      link.setAttribute("aria-current", "page");
+    } else {
+      link.removeAttribute("aria-current");
+    }
+  }
+
+  for (const group of nodes.siteNav.querySelectorAll(".nav-group")) {
+    group.classList.toggle("active", Boolean(group.querySelector("a.active")));
   }
 }
 
@@ -447,6 +464,31 @@ function applyHeroVariant(page) {
   }
 }
 
+const routeKickers = {
+  "/": "AI Product & Engineering Leader",
+  "/about": "Profile",
+  "/ai-leadership-brief": "Leadership",
+  "/experience": "Career",
+  "/publications": "Research",
+  "/resume": "Résumé",
+  "/contact": "Contact",
+  "/blog": "Blog",
+  "/projects/kiara-usage": "Guide"
+};
+
+function routeKicker(route) {
+  if (routeKickers[route]) {
+    return routeKickers[route];
+  }
+  if (route.startsWith("/blog/")) {
+    return "Blog Post";
+  }
+  if (route.startsWith("/projects/")) {
+    return "Case Study";
+  }
+  return "Portfolio";
+}
+
 async function renderRoute(route) {
   const page = routeMap.get(route) || routeMap.get("/");
   if (!page) {
@@ -456,13 +498,7 @@ async function renderRoute(route) {
   nodes.content.innerHTML = '<p class="loading">Loading content...</p>';
   nodes.blogToc.innerHTML = "";
   nodes.blogToc.classList.remove("is-visible");
-  nodes.routeLabel.textContent = page.route === "/" ? "Public Portfolio" : "Portfolio Section";
-  if (page.route === "/blog") {
-    nodes.routeLabel.textContent = "Blog";
-  }
-  if (page.route.startsWith("/blog/")) {
-    nodes.routeLabel.textContent = "Blog Post";
-  }
+  nodes.routeLabel.textContent = routeKicker(page.route);
   nodes.pageTitle.textContent = page.label;
   nodes.pageSubtitle.textContent = page.subtitle;
   applyHeroVariant(page);
@@ -486,7 +522,7 @@ async function renderRoute(route) {
     rewriteAnchorLinks(nodes.content);
     enhanceEmbeds(nodes.content);
     renderBlogToc(page.route);
-    activateSidebar(page.route);
+    activateNav(page.route);
     animateContent();
   } catch (error) {
     nodes.content.innerHTML =
@@ -495,22 +531,39 @@ async function renderRoute(route) {
   }
 }
 
+function setMenuOpen(isOpen) {
+  nodes.siteNav.classList.toggle("is-open", isOpen);
+  nodes.menuToggle.setAttribute("aria-expanded", String(isOpen));
+}
+
 function onRouteChange() {
   const route = getRouteFromHash();
   renderRoute(route);
-  nodes.sidebar.classList.remove("is-open");
+  setMenuOpen(false);
+  if (nodes.siteNav.contains(document.activeElement)) {
+    document.activeElement.blur();
+  }
 }
 
 function initMobileMenu() {
   nodes.menuToggle.addEventListener("click", () => {
-    nodes.sidebar.classList.toggle("is-open");
+    setMenuOpen(!nodes.siteNav.classList.contains("is-open"));
   });
 
   document.addEventListener("click", (event) => {
-    const clickInsideMenu = nodes.sidebar.contains(event.target);
+    const clickInsideMenu = nodes.siteNav.contains(event.target);
     const clickButton = nodes.menuToggle.contains(event.target);
     if (!clickInsideMenu && !clickButton) {
-      nodes.sidebar.classList.remove("is-open");
+      setMenuOpen(false);
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      setMenuOpen(false);
+      if (nodes.siteNav.contains(document.activeElement)) {
+        document.activeElement.blur();
+      }
     }
   });
 }

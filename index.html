@@ -8,12 +8,12 @@
       name="description"
       content="Portfolio of Anuj Kapoor: AI product engineering, copilot workflows, cloud systems, and research-backed innovation."
     />
-    <meta name="theme-color" content="#0b121a" />
+    <meta name="theme-color" content="#11263d" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -25,73 +25,72 @@
     <script src="app.js" defer></script>
   </head>
   <body>
-    <div class="ambient ambient-warm"></div>
-    <div class="ambient ambient-cool"></div>
-    <div class="ambient-grid"></div>
+    <div class="topline">
+      <div class="wrap">
+        <span>AI Product &amp; Engineering Leader &middot; 16 years &middot; Microsoft, Amazon</span>
+        <a href="enhancements/Resume_latest.pdf" target="_blank" rel="noopener noreferrer">Download résumé (PDF)</a>
+      </div>
+    </div>
 
-    <header class="topbar">
-      <a class="brand" href="#/">
-        <span class="brand-dot"></span>
-        <span class="brand-text">Anuj Kapoor</span>
-      </a>
-      <nav class="top-links" aria-label="Primary">
-        <a href="#/ai-leadership-brief">Leadership</a>
-        <a href="#/experience">Experience</a>
-        <a href="#/projects/copilot-customer-support">Projects</a>
-        <a href="#/blog">Blog</a>
-        <a href="#/publications">Publications</a>
-        <a href="enhancements/Resume_latest.pdf" target="_blank" rel="noopener noreferrer">Resume PDF</a>
-        <a href="#/contact" class="top-link-pill">Contact</a>
-      </nav>
-      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation">
-        Menu
-      </button>
+    <header class="mast">
+      <div class="wrap">
+        <a class="logo" href="#/"><b>Anuj Kapoor</b><span>Portfolio</span></a>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="#/" data-route="/">Home</a>
+          <a href="#/about" data-route="/about">About</a>
+          <a href="#/ai-leadership-brief" data-route="/ai-leadership-brief">Leadership</a>
+          <a href="#/experience" data-route="/experience">Experience</a>
+          <div class="nav-group">
+            <button type="button" class="nav-group-toggle" aria-haspopup="true">Projects</button>
+            <div class="nav-menu">
+              <a href="#/projects/copilot-customer-support" data-route="/projects/copilot-customer-support">Copilot Hub for Support</a>
+              <a href="#/projects/kiara-db" data-route="/projects/kiara-db">Kiara DB</a>
+              <a href="#/projects/agent-alina" data-route="/projects/agent-alina">Agent Alina</a>
+              <a href="#/projects/flex-travel" data-route="/projects/flex-travel">FLEX Travel</a>
+              <a href="#/projects/alexa-smart-home" data-route="/projects/alexa-smart-home">Alexa Smart Home</a>
+              <a href="#/projects/kiara-usage" data-route="/projects/kiara-usage">Kiara Usage Guide</a>
+            </div>
+          </div>
+          <div class="nav-group">
+            <button type="button" class="nav-group-toggle" aria-haspopup="true">Writing</button>
+            <div class="nav-menu">
+              <a href="#/blog" data-route="/blog">All blog posts</a>
+              <a href="#/blog/ai-agent-gaslighting-multi-agent-cost" data-route="/blog/ai-agent-gaslighting-multi-agent-cost">AI Agent Gaslighting</a>
+              <a href="#/blog/your-agent-has-40-tools" data-route="/blog/your-agent-has-40-tools">Your Agent Has 40 Tools</a>
+              <a href="#/blog/monroe-police-digital-safety" data-route="/blog/monroe-police-digital-safety">Monroe PD Digital Safety</a>
+              <a href="#/publications" data-route="/publications">Publications</a>
+            </div>
+          </div>
+          <a href="#/resume" data-route="/resume">Resume</a>
+          <a href="#/contact" data-route="/contact" class="nav-mobile-only">Contact</a>
+        </nav>
+        <div class="mast-actions">
+          <a href="#/contact" class="btn primary" data-route="/contact">Get in touch</a>
+          <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+            Menu
+          </button>
+        </div>
+      </div>
     </header>
 
     <div class="shell">
-      <aside id="sidebar" class="sidebar" aria-label="Section navigation">
-        <section>
-          <p class="sidebar-title">Main</p>
-          <a href="#/" data-route="/">Home</a>
-          <a href="#/about" data-route="/about">About</a>
-          <a href="#/ai-leadership-brief" data-route="/ai-leadership-brief">AI Leadership Brief</a>
-          <a href="#/experience" data-route="/experience">Experience</a>
-          <a href="#/resume" data-route="/resume">Resume</a>
-          <a href="#/contact" data-route="/contact">Contact</a>
-        </section>
-        <section>
-          <p class="sidebar-title">Projects</p>
-          <a href="#/projects/copilot-customer-support" data-route="/projects/copilot-customer-support">Copilot for Support</a>
-          <a href="#/projects/alexa-smart-home" data-route="/projects/alexa-smart-home">Alexa Smart Home</a>
-          <a href="#/projects/kiara-db" data-route="/projects/kiara-db">Kiara DB</a>
-          <a href="#/projects/kiara-usage" data-route="/projects/kiara-usage">Kiara Usage Guide</a>
-          <a href="#/projects/agent-alina" data-route="/projects/agent-alina">Agent Alina</a>
-        </section>
-        <section>
-          <p class="sidebar-title">Research</p>
-          <a href="#/publications" data-route="/publications">Publications</a>
-        </section>
-        <section>
-          <p class="sidebar-title">Blog</p>
-          <a href="#/blog" data-route="/blog">All Posts</a>
-          <a href="#/blog/ai-agent-gaslighting-multi-agent-cost" data-route="/blog/ai-agent-gaslighting-multi-agent-cost">AI Agent Gaslighting</a>
-          <a href="#/blog/your-agent-has-40-tools" data-route="/blog/your-agent-has-40-tools">Your Agent Has 40 Tools</a>
-          <a href="#/blog/monroe-police-digital-safety" data-route="/blog/monroe-police-digital-safety">Monroe PD Digital Safety</a>
-        </section>
-      </aside>
-
       <main class="main-content">
         <section id="hero-panel" class="hero-panel reveal">
+          <div class="hero-bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i></div>
           <div class="hero-copy">
-            <p id="route-label" class="route-label">Public Portfolio</p>
+            <p id="route-label" class="route-label">AI Product &amp; Engineering Leader</p>
             <h1 id="page-title">Anuj Kapoor</h1>
             <p id="page-subtitle" class="page-subtitle">
               Building AI products that turn customer pain into scalable support, search, and automation experiences.
             </p>
-            <div class="hero-badges">
-              <span>16 years in software engineering</span>
-              <span>Microsoft, Amazon, Priceline, Infosys</span>
-              <span>AI + Product + Cloud systems</span>
+            <ul class="hero-badges">
+              <li>16 years shipping at scale</li>
+              <li>Microsoft &middot; Amazon &middot; Priceline</li>
+              <li>IEEE Senior Member</li>
+            </ul>
+            <div class="hero-ctas">
+              <a class="btn primary" href="#/projects/copilot-customer-support">See the outcomes</a>
+              <a class="btn line" href="enhancements/Resume_latest.pdf" target="_blank" rel="noopener noreferrer">Download résumé</a>
             </div>
           </div>
           <div id="hero-visual" class="hero-visual" aria-hidden="true">

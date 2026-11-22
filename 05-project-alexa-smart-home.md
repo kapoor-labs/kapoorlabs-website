@@ -1,36 +1,22 @@
 ---
-title: "Alexa Smart Home Registrations"
-description: "Customer-facing onboarding flows for Smart Home device setup"
+title: "Alexa Smart Home"
+description: "Helping Alexa customers set up smart home devices successfully, and helping define the standard that connects them."
 layout: page
 ---
 
-# Alexa Smart Home Registrations
+<div class="stats">
+<div class="stat dark"><span class="i i-radio"></span><b>Matter</b><span>contributed to the cross-industry smart home standard</span></div>
+<div class="stat"><span class="i i-network"></span><b>4 ecosystems</b><span>Amazon, Apple, Google, and Samsung SmartThings, with the Connectivity Standards Alliance</span></div>
+</div>
 
-## Overview
+## What I worked on
 
-At Amazon, I worked on Alexa Smart Home customer-facing experiences that helped users set up and manage smart home devices more successfully.
+<ul class="icon-list">
+<li><span class="icon-tile"><span class="i i-house"></span></span><div><b>Device setup that works</b>Customer-facing flows that helped people set up and manage smart home devices with Alexa.</div></li>
+<li><span class="icon-tile"><span class="i i-shield-check"></span></span><div><b>Secure interoperability</b>Technology that lets devices from different ecosystems work together securely.</div></li>
+<li><span class="icon-tile"><span class="i i-cloud"></span></span><div><b>One IP-based standard</b>Supported the industry move to a common IP-based connectivity framework for IoT.</div></li>
+</ul>
 
-## Problem
+<p class="section-note">My role: Senior Full Stack Engineer, Alexa Smart Home (2020–2021).</p>
 
-Smart Home setup can be complex for customers because it involves devices, accounts, skills, network state, partner integrations, and multiple points of possible failure. A poor setup experience can reduce customer confidence and prevent successful device activation.
-
-## Solution
-
-The work focused on improving customer-facing onboarding and registration experiences so customers could more reliably connect and manage Smart Home devices through Alexa.
-
-## My Contribution
-
-I contributed as a Senior Full Stack Engineer, working on implementation, customer-facing flows, service reliability, and automation features for Alexa Smart Home device setup.
-
-## Technical Themes
-
-- Full-stack product engineering
-- Customer onboarding
-- Smart Home device setup
-- Service reliability
-- Scalable cloud workflows
-- Customer-facing automation
-
-## Portfolio Positioning
-
-This project is useful for showing breadth beyond Microsoft: large-scale consumer product engineering, reliability-minded design, and the ability to build user-facing experiences at major technology companies.
+<div class="cta-row"><a class="btn line" href="#/experience">See full experience</a></div>

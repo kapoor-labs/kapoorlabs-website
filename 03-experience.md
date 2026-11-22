@@ -1,91 +1,46 @@
 ---
 title: "Experience"
-description: "Professional experience across Microsoft, Amazon, Priceline, and Infosys"
+description: "16 years across Microsoft, Amazon, Priceline, and Infosys, from enterprise delivery to AI products."
 layout: page
 ---
 
-# Experience
+<div class="timeline">
+<div class="tl-item">
+<div class="tl-when">Nov 2021 – now</div>
+<div class="tl-body">
+<h3>Microsoft</h3>
+<p class="tl-role">Senior Software Engineer · Customer Support AI &amp; Copilot</p>
+<p>AI experiences for Microsoft support: Copilot Hub, agent integrations, and tool orchestration.</p>
+<ul class="metrics"><li><b>10×</b> support productivity</li><li><b>−32%</b> customer pain time</li><li>Shipped in Dynamics 365</li></ul>
+</div>
+</div>
+<div class="tl-item">
+<div class="tl-when">Jul 2020 – Nov 2021</div>
+<div class="tl-body">
+<h3>Amazon</h3>
+<p class="tl-role">Senior Full Stack Engineer · Alexa Smart Home</p>
+<p>Device setup experiences for Alexa customers, plus work on the Matter interoperability standard.</p>
+<ul class="metrics"><li>Matter standard contributor</li></ul>
+</div>
+</div>
+<div class="tl-item">
+<div class="tl-when">Jul 2017 – Jul 2020</div>
+<div class="tl-body">
+<h3>Priceline</h3>
+<p class="tl-role">Senior Full Stack Engineer · Airlines Product</p>
+<p>Built Agent Alina, FLEX Travel, and Kiara DB for the flights product.</p>
+<ul class="metrics"><li><b>+20%</b> bookings (Alina)</li><li><b>+6%</b> calendar pricing</li><li><b>−60%</b> P95 latency (Kiara)</li></ul>
+</div>
+</div>
+<div class="tl-item">
+<div class="tl-when">Jun 2008 – Jul 2017</div>
+<div class="tl-body">
+<h3>Infosys</h3>
+<p class="tl-role">Technology Lead · Client operations</p>
+<p>Turned business requirements into scalable software for CVS Pharmacy, Sears, and Meijer.</p>
+<ul class="metrics"><li>9 years enterprise delivery</li></ul>
+</div>
+</div>
+</div>
 
-## Leadership Focus
-
-I have consistently worked at the intersection of product direction, technical architecture, and execution delivery. My focus is building AI-powered customer experiences that improve user outcomes while creating scalable foundations teams can build on.
-
-## Microsoft — Senior Software Engineer
-**Customer Support AI & Copilot Experiences**  
-**Nov 2021 – Present**
-
-I build AI and ML-powered experiences for Microsoft customer support, with a focus on Copilot Hub, agent integrations, tool orchestration, and productivity workflows for support engineers.
-
-### Focus Areas
-
-- Copilot experiences for customer support
-- Support engineer productivity workflows
-- Agent integrations and orchestration
-- Case intelligence and guided resolution
-- Prompt engineering and evaluation loops
-- Dataverse and Power Platform integrations
-
-### Representative Impact
-
-- Designed and co-developed an AI-first support productivity platform.
-- Helped translate complex support workflows into guided AI-assisted experiences.
-- Built systems intended to improve support quality, speed, and consistency.
-- Partnered across functions to move from ambiguous support pain points to practical production workflows.
-
-## Amazon — Senior Full Stack Engineer
-**Alexa Smart Home**  
-**July 2020 – Nov 2021**
-
-I worked on customer-facing Smart Home experiences for Alexa, focused on helping customers set up and manage smart home devices more successfully.
-
-### Focus Areas
-
-- Device onboarding flows
-- Smart Home registration experiences
-- Customer-facing automation
-- Service reliability
-- Full-stack product engineering
-- Cross-team delivery for customer-critical setup journeys
-
-## Priceline — Senior Full Stack Engineer
-**Airlines Product**  
-**July 2017 – July 2020**
-
-I designed and implemented customer-facing solutions for Priceline’s flights product, including AI chatbot experiences, flexible travel recommendations, and high-performance data infrastructure.
-
-### Representative Projects
-
-- Kiara DB — in-memory static NoSQL database
-- Agent Alina — AI-powered travel chatbot
-- FLEX Travel — flexible travel recommendation platform
-
-### Highlighted Outcome
-
-- Agent Alina experimentation reported approximately 20% higher booking likelihood and 30% fewer manual searches for users who engaged with the chatbot.
-
-## Infosys — Technology Lead
-**Client Operations**  
-**June 2008 – July 2017**
-
-I translated business requirements for enterprise clients into scalable software solutions across multiple industries.
-
-### Representative Clients
-
-- CVS Pharmacy
-- Sears
-- Meijer
-
-### Focus Areas
-
-- Enterprise software delivery
-- Client operations
-- Requirements translation
-- Scalable application development
-- Technical leadership
-
-## Leadership Readiness for AI Roles
-
-- Comfortable owning roadmap and architecture together
-- Strong in fast prototyping followed by production hardening
-- Experienced in defining quality loops for AI-assisted workflows
-- Proven builder across enterprise and consumer-scale contexts
+<div class="cta-row"><a class="btn primary" href="enhancements/Resume_latest.pdf">Download résumé (PDF)</a><a class="btn line" href="https://www.linkedin.com/in/anuj-kapoor-38b6a899/">LinkedIn</a></div>

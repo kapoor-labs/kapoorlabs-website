@@ -1,65 +1,39 @@
 ---
 title: "AI Leadership Brief"
-description: "How I lead AI product and engineering from vision to measurable customer outcomes"
+description: "How I take AI products from customer pain to measured outcomes, and what I'd do in my first 90 days."
 layout: page
 ---
 
-# AI Leadership Brief
+## How I lead
 
-## Executive Summary
+<div class="pillars">
+<div class="pillar"><span class="icon-tile navy"><span class="i i-target"></span></span><h3>Outcomes over features</h3><ul><li>Turn ambiguous pain into clear product bets</li><li>Set success metrics before writing code</li></ul></div>
+<div class="pillar"><span class="icon-tile navy"><span class="i i-users"></span></span><h3>Teams that own it</h3><ul><li>Engineers who think in customer outcomes</li><li>High bar for design and code quality</li></ul></div>
+<div class="pillar"><span class="icon-tile navy"><span class="i i-shield-check"></span></span><h3>AI you can trust</h3><ul><li>Evaluation loops in every release</li><li>Safety, reliability, and observability from day one</li></ul></div>
+</div>
 
-I build and scale AI products that solve real customer problems. My leadership style combines product clarity, engineering depth, and execution discipline so teams can ship fast without sacrificing trust, reliability, or long-term maintainability.
+## Track record
 
-## Where I Add the Most Value
+<div class="stats">
+<div class="stat dark"><span class="i i-zap"></span><b>10×</b><span>support productivity</span><small>Copilot Hub · Microsoft</small></div>
+<div class="stat"><span class="i i-rocket"></span><b>Shipped</b><span>internal tool → Dynamics 365</span><small>Copilot Hub · Microsoft</small></div>
+<div class="stat"><span class="i i-trending-up"></span><b>+20%</b><span>booking likelihood</span><small>Agent Alina · Priceline</small></div>
+</div>
 
-- AI support and productivity platforms
-- Copilot and agent-based workflow systems
-- Enterprise automation with measurable customer and business impact
-- Product areas where fast experimentation and robust architecture must co-exist
+## First 90 days
 
-## Leadership Operating Model
+<div class="pillars">
+<div class="pillar"><small>Days 1–30</small><h3>Listen</h3><p>Map customer pain, funnel bottlenecks, and the current architecture. Agree on success metrics.</p></div>
+<div class="pillar"><small>Days 31–60</small><h3>Prove</h3><p>Ship focused pilots in the highest-impact workflows, with an evaluation loop from day one.</p></div>
+<div class="pillar"><small>Days 61–90</small><h3>Scale</h3><p>Turn what worked into platform capabilities, a roadmap, and a clear ownership model.</p></div>
+</div>
 
-### 1. Strategy to Execution
-- Translate ambiguous customer pain into clear product bets.
-- Define technical strategy, architecture, and delivery phases.
-- Prioritize outcomes over feature volume.
+## Roles I'm built for
 
-### 2. Build High-Performance Teams
-- Coach engineers to think in product outcomes, not just tickets.
-- Establish strong design and code quality standards.
-- Create ownership culture across product, engineering, and operations.
+<ul class="chips">
+<li><span class="i i-briefcase"></span>Head of AI Product Engineering</li>
+<li><span class="i i-briefcase"></span>Director of AI Engineering</li>
+<li><span class="i i-briefcase"></span>Principal AI Product &amp; Platform Lead</li>
+</ul>
 
-### 3. AI Quality and Trust
-- Put prompt and response evaluation loops into the development lifecycle.
-- Treat safety, reliability, and observability as first-class requirements.
-- Use iterative measurement to improve model-assisted workflows.
-
-## Selected Evidence of Impact
-
-- Agent Alina showed approximately 20% higher booking likelihood among users who engaged with the chatbot.
-- Agent Alina users performed approximately 30% fewer manual searches due to proactive alternate-option exploration.
-- Built and co-developed AI-assisted support workflows focused on improving support speed, quality, and consistency.
-
-## 30-60-90 Day Leadership Plan (Typical)
-
-### First 30 Days
-- Understand customer pain, funnel bottlenecks, and current architecture.
-- Align stakeholders on success metrics and constraints.
-
-### Days 31-60
-- Launch focused pilot improvements in high-impact workflows.
-- Establish a quality loop for prompts, grounding, and response outcomes.
-
-### Days 61-90
-- Scale validated patterns into platform capabilities.
-- Formalize roadmap, team ownership model, and execution cadence.
-
-## Roles I Am Best Aligned With
-
-- Head of AI Product Engineering
-- Director of AI Engineering
-- Principal AI Product and Platform Lead
-
-## Recruiter and Hiring Manager Notes
-
-I can provide deeper evidence packs during interview loops, including architecture walkthroughs, product decision narratives, and approved impact summaries.
+<div class="cta-row"><a class="btn primary" href="#/contact">Start a conversation</a></div>

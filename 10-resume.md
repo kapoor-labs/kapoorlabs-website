@@ -1,76 +1,36 @@
 ---
-title: "Resume"
-description: "Leadership-oriented professional summary for AI product and engineering roles"
+title: "Résumé"
+description: "The one-page version. Download the PDF for full details."
 layout: page
 ---
 
-# Resume
+<div class="cta-row" style="margin-top:0"><a class="btn primary" href="enhancements/Resume_latest.pdf"><span class="i i-download"></span>Download résumé (PDF)</a><a class="btn line" href="https://www.linkedin.com/in/anuj-kapoor-38b6a899/">LinkedIn</a></div>
 
-## Anuj Kapoor
+## Highlights
 
-**AI Product and Engineering Leader · Creative Builder · Customer-Obsessed Technical Leader**
-
-## Summary
-
-Senior Software Engineer with 16 years of experience building customer-facing platforms, AI-powered support experiences, agentic workflows, and scalable cloud systems. Strong background turning ambiguous customer pain into practical AI products through product thinking, technical depth, and execution discipline.
-
-Target roles include Head of AI Product Engineering, Director of AI Engineering, and Principal AI Platform Leadership positions.
-
-## Core Skills
-
-- AI product engineering
-- Copilot and agentic workflows
-- RAG and Graph RAG patterns
-- Prompt strategy and evaluation loops
-- Azure and AWS
-- Power Platform and Dataverse
-- React, TypeScript, C#, Java, Python
-- Microservices and scalable cloud systems
-
-## Leadership Strengths
-
-- Product strategy to execution alignment
-- Cross-functional team leadership
-- AI quality loops and evaluation-first development
-- Customer-outcome driven prioritization
-- Mentoring and leveling engineering talent
+<div class="stats">
+<div class="stat dark"><span class="i i-zap"></span><b>10×</b><span>support productivity</span><small>Copilot Hub · Microsoft</small></div>
+<div class="stat"><span class="i i-timer"></span><b>−32%</b><span>customer pain time</span><small>Copilot Hub · Microsoft</small></div>
+<div class="stat"><span class="i i-gauge"></span><b>−60%</b><span>P95 latency</span><small>Kiara DB</small></div>
+<div class="stat"><span class="i i-trending-up"></span><b>+20%</b><span>booking likelihood</span><small>Agent Alina · Priceline</small></div>
+</div>
 
 ## Experience
 
-### Microsoft — Senior Software Engineer
-**Nov 2021 – Present**
+<div class="chip-group"><b>2021 – now</b><div><strong>Microsoft</strong> · Senior Software Engineer, Customer Support AI &amp; Copilot</div></div>
+<div class="chip-group"><b>2020 – 2021</b><div><strong>Amazon</strong> · Senior Full Stack Engineer, Alexa Smart Home</div></div>
+<div class="chip-group"><b>2017 – 2020</b><div><strong>Priceline</strong> · Senior Full Stack Engineer, Airlines Product</div></div>
+<div class="chip-group"><b>2008 – 2017</b><div><strong>Infosys</strong> · Technology Lead, Client operations</div></div>
 
-Builds AI and ML-powered experiences for Microsoft customer support, focused on Copilot Hub, agent integrations, tool orchestration, and productivity workflows for support engineers.
+## Skills
 
-### Amazon — Senior Full Stack Engineer, Alexa Smart Home
-**July 2020 – Nov 2021**
+<ul class="chips">
+<li>RAG &amp; Graph RAG</li><li>Agent orchestration</li><li>Prompt evaluation</li><li>Copilot Studio</li><li>Azure AI Foundry</li><li>Azure OpenAI</li><li>Java</li><li>TypeScript</li><li>C#</li><li>Python</li><li>React</li><li>Azure</li><li>AWS</li>
+</ul>
 
-Implemented customer-facing solutions that helped Alexa customers set up and manage Smart Home devices more successfully.
+## Education &amp; credentials
 
-### Priceline — Senior Full Stack Engineer, Airlines Product
-**July 2017 – July 2020**
-
-Designed and implemented customer-facing solutions for Priceline’s flights product, including AI chatbot, travel recommendation, and in-memory database projects.
-
-### Infosys — Technology Lead
-**June 2008 – July 2017**
-
-Translated business requirements for enterprise clients into scalable software solutions.
-
-## Featured Projects
-
-- Copilot for Customer Support
-- Alexa Smart Home Registrations
-- Kiara DB
-- Agent Alina
-- FLEX Travel
-
-## Selected Measurable Signals
-
-- Agent Alina experimentation reported approximately 20% higher booking likelihood among chatbot-engaged users.
-- Agent Alina users performed approximately 30% fewer manual searches through proactive alternative exploration.
-
-## Education
-
-**Bachelor of Technology, Electronics and Communications**  
-Punjab Technical University, 2008
+<ul class="icon-list">
+<li><span class="icon-tile"><span class="i i-graduation-cap"></span></span><div><b>B.Tech, Electronics &amp; Communications</b>Punjab Technical University, 2008</div></li>
+<li><span class="icon-tile"><span class="i i-award"></span></span><div><b>IEEE Senior Member</b>Peer-reviewed author · Azure AI Engineer Associate</div></li>
+</ul>

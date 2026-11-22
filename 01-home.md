@@ -1,73 +1,80 @@
 ---
 title: "Anuj Kapoor"
-description: "AI Product and Engineering Leader for enterprise copilots, agents, and customer-impact platforms"
+description: "I turn ambiguous customer pain into AI products that ship, and I measure what they change."
 layout: page
 permalink: /
 ---
 
-# Anuj Kapoor
+<div class="stats">
+<div class="stat dark"><span class="i i-zap"></span><b>10×</b><span>support-engineer productivity</span><small>Copilot Hub for Support · Microsoft</small></div>
+<div class="stat"><span class="i i-timer"></span><b>32%</b><span>less customer pain time</span><small>Copilot Hub for Support · Microsoft</small></div>
+<div class="stat"><span class="i i-gauge"></span><b>60%</b><span>lower P95 response time</span><small>Kiara DB · Priceline</small></div>
+<div class="stat"><span class="i i-trending-up"></span><b>+20%</b><span>booking likelihood</span><small>Agent Alina · Priceline</small></div>
+</div>
 
-## AI Product and Engineering Leader · Creative Builder · Customer-Obsessed Technical Leader
+## Selected work
 
-I am a Senior Software Engineer with 16 years of experience building customer-facing platforms, AI-powered support experiences, agentic workflows, and scalable cloud systems.
+<p class="section-note">Outcomes first. Each card opens a one-screen case study.</p>
 
-My work sits at the intersection of **AI product innovation**, **enterprise engineering**, and **customer problem solving**. I specialize in turning ambiguous customer pain into practical products through rapid prototyping, scalable architecture, and disciplined execution.
+<div class="cards">
+<a class="card" href="#/projects/copilot-customer-support">
+<span class="card-top"><span class="icon-tile navy"><span class="i i-bot"></span></span><span class="card-org">Microsoft · 2021–now</span></span>
+<h3>Copilot Hub for Support</h3>
+<p>AI-first workspace that turns complex support cases into guided, faster resolution.</p>
+<ul class="metrics"><li><b>10×</b> productivity</li><li><b>−32%</b> customer pain time</li><li>Shipped in Dynamics 365</li></ul>
+<span class="card-more">See outcomes <span class="i i-arrow-right"></span></span>
+</a>
+<a class="card" href="#/projects/kiara-db">
+<span class="card-top"><span class="icon-tile"><span class="i i-database"></span></span><span class="card-org">Open source · Research</span></span>
+<h3>Kiara DB</h3>
+<p>In-memory search by any mix of fields, with no index per combination.</p>
+<ul class="metrics"><li><b>−60%</b> P95 latency</li><li>Won <b>16/16</b> benchmarks vs Fuse.js</li><li>Peer-reviewed</li></ul>
+<span class="card-more">See outcomes <span class="i i-arrow-right"></span></span>
+</a>
+<a class="card" href="#/projects/agent-alina">
+<span class="card-top"><span class="icon-tile"><span class="i i-message-square"></span></span><span class="card-org">Priceline · 2017–2020</span></span>
+<h3>Agent Alina</h3>
+<p>Travel chatbot that searches alternate dates and options in the background.</p>
+<ul class="metrics"><li><b>+20%</b> bookings</li><li><b>−30%</b> manual searches</li></ul>
+<span class="card-more">Watch the demo <span class="i i-arrow-right"></span></span>
+</a>
+<a class="card" href="#/projects/flex-travel">
+<span class="card-top"><span class="icon-tile"><span class="i i-plane"></span></span><span class="card-org">Priceline · 2017–2020</span></span>
+<h3>FLEX Travel</h3>
+<p>Recommendation framework that turns "my dates are flexible" into bookable options.</p>
+<ul class="metrics"><li><b>+6%</b> calendar pricing</li><li><b>+4%</b> alternate days</li><li><b>+3%</b> chatbot</li><li><b>+2%</b> alternate airports</li></ul>
+<span class="card-more">See outcomes <span class="i i-arrow-right"></span></span>
+</a>
+<a class="card" href="#/projects/alexa-smart-home">
+<span class="card-top"><span class="icon-tile"><span class="i i-house"></span></span><span class="card-org">Amazon · 2020–2021</span></span>
+<h3>Alexa Smart Home</h3>
+<p>Device setup for Alexa customers, plus work on Matter, the cross-industry smart home standard.</p>
+<ul class="metrics"><li>Matter standard contributor</li><li>Amazon · Apple · Google · Samsung</li></ul>
+<span class="card-more">See outcomes <span class="i i-arrow-right"></span></span>
+</a>
+</div>
 
-## Hiring Manager Snapshot
+## Recent writing
 
-- 16 years across Microsoft, Amazon, Priceline, and Infosys
-- End-to-end builder across product strategy, architecture, and implementation
-- Proven in customer-facing AI, support productivity, and workflow automation
-- Strong fit for AI platform leadership where product impact and engineering rigor must both be high
+<div class="pubs">
+<a class="pub" href="https://thenextweb.com/news/enterprise-software-feature-generated-not-shipped"><span class="icon-tile"><span class="i i-newspaper"></span></span><span><b>Your next enterprise software feature won't be shipped. It will be generated</b><span class="pub-meta">The Next Web · Sep 2026</span></span><span class="i i-external-link"></span></a>
+<a class="pub" href="https://devops.com/the-missing-runtime-for-long-running-ai-agents/"><span class="icon-tile"><span class="i i-newspaper"></span></span><span><b>The Missing Runtime for Long-Running AI Agents</b><span class="pub-meta">DevOps.com · Aug 2026</span></span><span class="i i-external-link"></span></a>
+<a class="pub" href="https://dzone.com/articles/ai-agents-distributed-systems"><span class="icon-tile"><span class="i i-newspaper"></span></span><span><b>Your AI Agent Is a Distributed System, Not a Chatbot</b><span class="pub-meta">DZone · Aug 2026</span></span><span class="i i-external-link"></span></a>
+</div>
 
-## What I Build
+<div class="cta-row"><a class="btn line" href="#/publications">All publications</a><a class="btn line" href="#/blog">Blog</a></div>
 
-- AI-powered customer support experiences
-- Copilot and agentic workflow platforms
-- Cloud-native enterprise applications
-- Search and recommendation systems
-- In-memory data infrastructure
-- Customer-facing product experiments
+## Credentials
 
-## Featured Work
+<ul class="chips">
+<li><span class="i i-award"></span>IEEE Senior Member</li>
+<li><span class="i i-flask-conical"></span>Peer-reviewed author</li>
+<li><span class="i i-badge-check"></span>Azure AI Engineer Associate</li>
+<li><span class="i i-brand-orcid"></span>ORCID 0000-0001-5662-358X</li>
+<li><span class="i i-graduation-cap"></span>B.Tech, Electronics &amp; Communications</li>
+</ul>
 
-### Copilot for Customer Support
-An AI-powered support productivity platform that helps support engineers understand cases faster, access guided insights, and resolve customer issues more consistently.
-
-### Alexa Smart Home Registrations
-Customer-facing Smart Home onboarding experiences designed to make Alexa device setup more reliable and easier for customers.
-
-### Kiara DB
-An in-memory static NoSQL database designed for flexible composite-key search without requiring composite indexes.
-
-### Agent Alina
-An AI travel chatbot that helped customers discover better flight options while reducing manual search effort.
-
-## Selected Outcomes
-
-- Agent Alina experimentation showed approximately **20% higher booking likelihood** for users who engaged with the chatbot.
-- Agent Alina users performed approximately **30% fewer manual searches** due to proactive alternate-option exploration.
-- Co-developed AI-first support workflows focused on quality, speed, and consistency for support engineers.
-
-## Leadership Scope I Can Own
-
-- AI copilot and agent roadmap definition
-- Cross-functional execution across engineering, product, design, and operations
-- Prompt/evaluation feedback loops tied to customer outcomes
-- Scalable architecture for enterprise-grade AI experiences
-- Hiring, mentoring, and leveling of AI product engineering teams
-
-## Research
-
-I authored the research paper **“Efficient Storage and Retrieval of In-Memory Static Data”**, published in the Journal of Algorithms and Computation.
-
-[Read the Research Paper](https://jac.ut.ac.ir/article_76227_f4783d3e9e2ddaf29259318978af6743.pdf)
-
-## Explore
-
-- [About Me](./02-about.md)
-- [AI Leadership Brief](./13-ai-leadership-brief.md)
-- [Experience](./03-experience.md)
-- [Projects](./04-project-copilot-customer-support.md)
-- [Research & Publications](./08-publications.md)
-- [Resume](./10-resume.md)
+<div class="banner">
+<div><h2>Building an AI product team? <em>Let's talk.</em></h2><p>Open to AI product and engineering leadership roles.</p></div>
+<div class="cta-row" style="margin:0"><a class="btn primary" href="#/contact">Get in touch</a><a class="btn line" href="enhancements/Resume_latest.pdf">Résumé (PDF)</a></div>
+</div>

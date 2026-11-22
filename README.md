@@ -7,8 +7,19 @@ This repository now includes a complete static portfolio website built from your
 - `index.html` - app shell and navigation
 - `styles.css` - modern responsive visual design
 - `app.js` - hash routing and Markdown rendering
-- Existing Markdown files (`01-home.md` ... `11-contact.md`, `13-ai-leadership-brief.md`, `-kiara-usage`) as content source
+- Existing Markdown files (`01-home.md` ... `13-ai-leadership-brief.md`, `-kiara-usage`) as content source
 - `profilePics/` portraits used in the hero
+- `assets/icons/` SVG icons (Lucide, ISC; brand icons from Simple Icons, CC0)
+
+## Writing pages
+
+Pages are outcome-first: lead with metrics, keep each page to about one screen, and link out for depth.
+Markdown pages can embed these HTML components (styled in `styles.css`); keep each HTML block free of blank lines so Markdown doesn't split it:
+
+- `<div class="stats">` of `<div class="stat">` tiles (`<b>` number, `<span>` label, optional `<small>` source); add `dark` to highlight one
+- `<div class="cards">` of `<a class="card">` outcome cards with `<ul class="metrics">` chips
+- `<ul class="icon-list">`, `<div class="pillars">`, `<div class="timeline">`, `<ul class="chips">`, `<div class="pubs">`, `<div class="cta-row">`, `<div class="banner">`
+- Icons: `<span class="i i-NAME"></span>`, where `NAME` is any file in `assets/icons/` (classes are listed in `styles.css`)
 
 ## How it works
 

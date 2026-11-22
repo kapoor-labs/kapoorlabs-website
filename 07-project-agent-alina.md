@@ -1,45 +1,26 @@
 ---
 title: "Agent Alina"
-description: "AI chatbot for travel booking and recommendation workflows"
+description: "A travel chatbot that did the searching for customers, and lifted bookings by about 20%."
 layout: page
 ---
 
-# Agent Alina — AI Travel Chatbot
+<div class="stats">
+<div class="stat dark"><span class="i i-trending-up"></span><b>+20%</b><span>more likely to book after chatting with Alina</span></div>
+<div class="stat"><span class="i i-search"></span><b>−30%</b><span>fewer manual searches per user</span></div>
+</div>
 
-## Overview
+## How it worked
 
-Agent Alina was an AI-based travel assistant designed to help customers find better flight options through conversational interaction and automated search workflows.
+<ul class="icon-list">
+<li><span class="icon-tile"><span class="i i-message-square"></span></span><div><b>Conversation in, options out</b>Customers described the trip. Alina handled the searching.</div></li>
+<li><span class="icon-tile"><span class="i i-calendar-days"></span></span><div><b>Background exploration</b>It checked nearby dates and alternatives so customers didn't have to search again.</div></li>
+<li><span class="icon-tile"><span class="i i-target"></span></span><div><b>Proven by experiment</b>Both numbers come from a Priceline experiment on the flights product.</div></li>
+</ul>
 
-## Problem
+<p class="section-note">My role: designed the chatbot concept and implementation, end to end.</p>
 
-Travel customers often compare many dates, airports, prices, and itinerary combinations before booking. This creates repeated manual searches and decision fatigue.
+## 3-minute demo
 
-## Solution
+[Watch the Agent Alina demo](https://er-anuj-kapoor85.wistia.com/medias/r0652mzbum)
 
-Agent Alina combined chatbot interaction with automated background exploration of alternate travel options. Instead of forcing customers to repeat searches manually, the bot could proactively explore nearby dates and alternatives.
-
-## Reported Experiment Outcomes
-
-- Customers who interacted with the chatbot were about 20% more likely to complete a booking.
-- Users performed about 30% fewer manual searches because the bot explored alternate options in the background.
-
-## My Contribution
-
-I designed the AI chatbot concept and implementation approach, combining product experimentation, travel search workflows, and customer-facing conversational UX.
-
-## Technical Themes
-
-- AI chatbot design
-- Travel search automation
-- Customer-facing experimentation
-- Recommendation workflows
-- Conversational product UX
-- Booking funnel optimization
-
-## Demo
-
-[Watch the 3-minute project demo](https://er-anuj-kapoor85.wistia.com/medias/r0652mzbum)
-
-## Portfolio Positioning
-
-Agent Alina is a strong example of early applied AI product thinking: using automation and conversational UX to reduce customer effort and improve conversion.
+<div class="cta-row"><a class="btn line" href="#/projects/flex-travel">Next: FLEX Travel</a></div>

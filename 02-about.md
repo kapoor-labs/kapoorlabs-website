@@ -1,42 +1,28 @@
 ---
 title: "About"
-description: "AI leadership profile across product strategy, engineering execution, and customer outcomes"
+description: "Senior Software Engineer at Microsoft in Seattle. I build AI products where customer pain meets engineering at scale."
 layout: page
 ---
 
-# About Me
+<div class="pillars">
+<div class="pillar"><span class="icon-tile navy"><span class="i i-lightbulb"></span></span><h3>Creative AI builder</h3><p>I spot customer friction and prototype an AI fix fast.</p></div>
+<div class="pillar"><span class="icon-tile navy"><span class="i i-users"></span></span><h3>Customer-obsessed</h3><p>I judge work by what it changes for customers: time saved, bookings won, setups completed.</p></div>
+<div class="pillar"><span class="icon-tile navy"><span class="i i-network"></span></span><h3>Systems thinker</h3><p>I own the path from prototype to production, on foundations that scale.</p></div>
+</div>
 
-I am an AI-focused software engineer and product-minded builder with 16 years of experience delivering customer-facing platforms, scalable cloud systems, and intelligent automation experiences.
+## Toolbox
 
-I currently work as a Senior Software Engineer at Microsoft, where my focus is on AI-powered customer support, Copilot experiences, agent integrations, tool orchestration, and productivity workflows for support engineers.
+<div class="chip-group"><b>AI patterns</b><ul class="chips"><li>RAG &amp; Graph RAG</li><li>Agent orchestration</li><li>Tool chaining</li><li>Prompt evaluation</li><li>Model-driven UI</li><li>LLM context design</li></ul></div>
+<div class="chip-group"><b>Agent platforms</b><ul class="chips"><li>Copilot Studio</li><li>Azure AI Foundry</li><li>Azure OpenAI</li><li>Dataverse agents</li><li>Custom connectors</li></ul></div>
+<div class="chip-group"><b>Engineering</b><ul class="chips"><li>Java</li><li>TypeScript</li><li>C#</li><li>Python</li><li>React</li><li>Microservices</li><li>Azure</li><li>AWS</li></ul></div>
 
-## Professional Identity
+## Credentials
 
-I describe my work through three themes:
+<ul class="icon-list">
+<li><span class="icon-tile"><span class="i i-award"></span></span><div><b>IEEE Senior Member</b>Since 2026</div></li>
+<li><span class="icon-tile"><span class="i i-badge-check"></span></span><div><b>Microsoft Certified: Azure AI Engineer Associate</b>2022 · also Azure AI Fundamentals, Oracle Certified Java Associate</div></li>
+<li><span class="icon-tile"><span class="i i-code"></span></span><div><b>Microsoft Global Hackathon</b>2022</div></li>
+<li><span class="icon-tile"><span class="i i-graduation-cap"></span></span><div><b>B.Tech, Electronics &amp; Communications</b>Punjab Technical University, 2008</div></li>
+</ul>
 
-### 1. Creative AI Builder
-I enjoy identifying customer friction and converting it into AI-first product experiences. I have worked on AI support platforms, chatbot experiences, intelligent recommendations, semantic search, prompt strategy, evaluation loops, and agent orchestration.
-
-### 2. Customer-Obsessed Engineer
-Much of my work has focused on measurable customer impact: faster case resolution, easier device onboarding, better travel discovery, and reduced manual effort in complex workflows.
-
-### 3. Scalable Systems Thinker
-My engineering background includes cloud platforms, microservices, databases, search systems, in-memory data structures, customer-facing experimentation, and enterprise-scale automation.
-
-## Areas of Expertise
-
-- AI product engineering
-- Copilot and agentic workflows
-- Retrieval-augmented generation patterns
-- Prompt evaluation and response quality loops
-- Enterprise support automation
-- Power Platform and Dataverse-integrated agents
-- Azure and AWS cloud systems
-- TypeScript, React, C#, Java, and Python
-- Search, databases, and performance optimization
-
-## Career Narrative
-
-Across Microsoft, Amazon, Priceline, and Infosys, I have repeatedly worked on products where customer experience, engineering quality, and business impact intersect.
-
-My work includes AI-powered support platforms at Microsoft, Smart Home customer onboarding at Amazon, travel recommendation and chatbot systems at Priceline, and enterprise software delivery for large clients earlier in my career.
+<div class="cta-row"><a class="btn primary" href="#/experience">See experience</a><a class="btn line" href="#/publications">Publications</a></div>
