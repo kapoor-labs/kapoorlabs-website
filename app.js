@@ -613,8 +613,11 @@ function initMentorForm() {
     setStatus("pending", "Sending…");
 
     try {
+      // Azure Static Web Apps sends `Referrer-Policy: same-origin`, which strips the Referer
+      // on this cross-origin request; FormSubmit rejects submissions without one.
       const response = await fetch(form.action.replace("formsubmit.co/", "formsubmit.co/ajax/"), {
         method: "POST",
+        referrerPolicy: "strict-origin-when-cross-origin",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify(Object.fromEntries(new FormData(form)))
       });
