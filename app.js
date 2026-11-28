@@ -31,6 +31,27 @@ const pageCatalog = [
     aliases: ["03-experience.md", "experience.md"]
   },
   {
+    route: "/judging",
+    file: "14-judging.md",
+    label: "Industry Judge & Reviewer",
+    subtitle: "Invited judge for startup pitch competitions and engineering hackathons.",
+    aliases: ["14-judging.md", "judging.md"]
+  },
+  {
+    route: "/speaking",
+    file: "15-speaking.md",
+    label: "Speaking & Demonstrations",
+    subtitle: "Talks, live demos, and project showcases.",
+    aliases: ["15-speaking.md", "speaking.md"]
+  },
+  {
+    route: "/mentoring",
+    file: "16-mentoring.md",
+    label: "Mentoring",
+    subtitle: "Helping students and early-career engineers grow.",
+    aliases: ["16-mentoring.md", "mentoring.md"]
+  },
+  {
     route: "/projects/copilot-customer-support",
     file: "04-project-copilot-customer-support.md",
     label: "Copilot for Customer Support",
@@ -469,6 +490,9 @@ const routeKickers = {
   "/about": "Profile",
   "/ai-leadership-brief": "Leadership",
   "/experience": "Career",
+  "/judging": "Judging",
+  "/speaking": "Speaking",
+  "/mentoring": "Mentoring",
   "/publications": "Research",
   "/resume": "Résumé",
   "/contact": "Contact",
@@ -568,6 +592,48 @@ function initMobileMenu() {
   });
 }
 
+// Mentorship form: posts to FormSubmit's AJAX endpoint so visitors stay on the page.
+function initMentorForm() {
+  nodes.content.addEventListener("submit", async (event) => {
+    const form = event.target.closest("form[data-mentor-form]");
+    if (!form) {
+      return;
+    }
+
+    event.preventDefault();
+    const status = form.querySelector(".form-status");
+    const button = form.querySelector('button[type="submit"]');
+    const recipient = form.action.split("/").pop();
+    const setStatus = (state, text) => {
+      status.dataset.state = state;
+      status.textContent = text;
+    };
+
+    button.disabled = true;
+    setStatus("pending", "Sending…");
+
+    try {
+      const response = await fetch(form.action.replace("formsubmit.co/", "formsubmit.co/ajax/"), {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(Object.fromEntries(new FormData(form)))
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok || String(result.success) !== "true") {
+        throw new Error(result.message || `Request failed with status ${response.status}`);
+      }
+
+      form.reset();
+      setStatus("success", "Thanks! Your request is on its way. I'll reply by email.");
+    } catch (error) {
+      console.error(error);
+      setStatus("error", `Sorry, your request couldn't be sent. Please email me at ${recipient} instead.`);
+    } finally {
+      button.disabled = false;
+    }
+  });
+}
+
 function bootstrap() {
   if (!window.location.hash) {
     window.location.hash = "#/";
@@ -575,6 +641,7 @@ function bootstrap() {
 
   initBlogTocNavigation();
   initMobileMenu();
+  initMentorForm();
   window.addEventListener("hashchange", onRouteChange);
   onRouteChange();
 }

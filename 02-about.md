@@ -22,6 +22,9 @@ layout: page
 <li><span class="icon-tile"><span class="i i-award"></span></span><div><b>IEEE Senior Member</b>Since 2026</div></li>
 <li><span class="icon-tile"><span class="i i-badge-check"></span></span><div><b>Microsoft Certified: Azure AI Engineer Associate</b>2022 · also Azure AI Fundamentals, Oracle Certified Java Associate</div></li>
 <li><span class="icon-tile"><span class="i i-code"></span></span><div><b>Microsoft Global Hackathon</b>2022</div></li>
+<li><span class="icon-tile"><span class="i i-users"></span></span><div><b>Industry judge</b>Venture Night at TechCrunch Disrupt and Slush; DOGFOOD and Speed Demon hackathons · <a href="#/judging">See judging record</a></div></li>
+<li><span class="icon-tile"><span class="i i-radio"></span></span><div><b>Speaker</b>IEEE Seattle Section; AI Tinkerers Seattle; demo to U.S. Senator Maria Cantwell at IEEE Innovators Night · <a href="#/speaking">See speaking</a></div></li>
+<li><span class="icon-tile"><span class="i i-users"></span></span><div><b>Mentor</b>5 professional mentorships completed with CodePath, 2026 season · <a href="#/mentoring">Request mentorship</a></div></li>
 <li><span class="icon-tile"><span class="i i-graduation-cap"></span></span><div><b>B.Tech, Electronics &amp; Communications</b>Punjab Technical University, 2008</div></li>
 </ul>
 

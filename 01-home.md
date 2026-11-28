@@ -64,11 +64,22 @@ permalink: /
 
 <div class="cta-row"><a class="btn line" href="#/publications">All publications</a><a class="btn line" href="#/blog">Blog</a></div>
 
+## Judging, speaking &amp; mentoring
+
+<div class="pubs">
+<a class="pub" href="#/mentoring"><span class="icon-tile navy"><span class="i i-users"></span></span><span><b>Mentor: 5 professional mentorships completed with CodePath</b><span class="pub-meta">CodePath · 2026 season · Request mentorship</span></span><span class="i i-arrow-right"></span></a>
+<a class="pub" href="#/speaking"><span class="icon-tile navy"><span class="i i-users"></span></span><span><b>Demonstrated JourneyBridge to U.S. Senator Maria Cantwell</b><span class="pub-meta">IEEE Innovators Night · IEEE Seattle Section</span></span><span class="i i-arrow-right"></span></a>
+<a class="pub" href="#/speaking"><span class="icon-tile navy"><span class="i i-radio"></span></span><span><b>Talks on enterprise AI agents and visual agent workflows</b><span class="pub-meta">IEEE Seattle Section · AI Tinkerers Seattle</span></span><span class="i i-arrow-right"></span></a>
+<a class="pub" href="#/judging"><span class="icon-tile navy"><span class="i i-rocket"></span></span><span><b>Startup pitch juries at TechCrunch Disrupt and Slush</b><span class="pub-meta">Venture Night San Francisco &amp; Helsinki · Tech Embassy</span></span><span class="i i-arrow-right"></span></a>
+<a class="pub" href="#/judging"><span class="icon-tile navy"><span class="i i-code"></span></span><span><b>Hackathon judge: 20 engineering submissions scored</b><span class="pub-meta">DOGFOOD &amp; Speed Demon · Hackathon Raptors</span></span><span class="i i-arrow-right"></span></a>
+</div>
+
 ## Credentials
 
 <ul class="chips">
 <li><span class="i i-award"></span>IEEE Senior Member</li>
 <li><span class="i i-flask-conical"></span>Peer-reviewed author</li>
+<li><span class="i i-award"></span>Industry judge · 4 competitions</li>
 <li><span class="i i-badge-check"></span>Azure AI Engineer Associate</li>
 <li><span class="i i-brand-orcid"></span>ORCID 0000-0001-5662-358X</li>
 <li><span class="i i-graduation-cap"></span>B.Tech, Electronics &amp; Communications</li>
