@@ -69,40 +69,6 @@ layout: page
 
 <p class="source-note">Source: <a href="https://github.com/kapoor-labs/kiara-ts-examples/blob/main/docs/fuse-comparison.md">KapoorLabs benchmark on GitHub</a>. One machine, mostly synthetic data, median of three isolated runs. Your results will differ.</p>
 
-## Measured against SQLite on five real-shaped datasets.
-
-<div class="bench">
-<div class="bench-legend"><span>Kiara (kiara 2.0.17, JVM)</span><span class="f">SQLite 3.53, tuned</span><em>Geomean median query time per dataset, log scale, lower is better</em></div>
-<div class="brow"><span class="q">Catalog, 10,000 records</span><div class="bars"><div class="bar"><i style="--w:4"></i>127.7 µs</div><div class="bar f"><i style="--w:92"></i>SQLite 378.7 µs</div></div><span class="x">2.97×</span></div>
-<div class="brow"><span class="q">Catalog, 100,000 records</span><div class="bars"><div class="bar"><i style="--w:4"></i>3.3 ms</div><div class="bar f"><i style="--w:92"></i>SQLite 3.8 ms</div></div><span class="x">1.17×</span></div>
-<div class="brow"><span class="q">Retail, 3,788 records</span><div class="bars"><div class="bar"><i style="--w:4"></i>25.1 µs</div><div class="bar f"><i style="--w:92"></i>SQLite 214.6 µs</div></div><span class="x">8.54×</span></div>
-<div class="brow"><span class="q">Schedule, 10,000 records</span><div class="bars"><div class="bar"><i style="--w:92"></i>210.7 µs</div><div class="bar f"><i style="--w:4"></i>SQLite 92.8 µs</div></div><span class="x">0.44×</span></div>
-<div class="brow"><span class="q">Schedule, 100,000 records</span><div class="bars"><div class="bar"><i style="--w:92"></i>6.0 ms</div><div class="bar f"><i style="--w:4"></i>SQLite 891.8 µs</div></div><span class="x">0.15×</span></div>
-</div>
-
-<ul class="icon-list">
-<li><span class="icon-tile"><span class="i i-timer"></span></span><div><b>Untuned SQL loses everywhere</b>Against generic (untuned) SQLite SQL, Kiara 2.0.17 won every dataset — from 1.3× on 10,000-record schedules to 11.7× on retail data.</div></li>
-<li><span class="icon-tile"><span class="i i-compass"></span></span><div><b>Where tuned SQLite wins</b>With hand-tuned indexes SQLite stays faster on the two schedule datasets (0.15–0.44×); Kiara wins the other three.</div></li>
-</ul>
-
-## Measured against VoltDB on the same datasets.
-
-<div class="bench">
-<div class="bench-legend"><span>Kiara (kiara 2.0.17, JVM)</span><span class="f">VoltDB 10.1, tuned</span><em>Geomean median query time per dataset, log scale, lower is better</em></div>
-<div class="brow"><span class="q">Catalog, 10,000 records</span><div class="bars"><div class="bar"><i style="--w:4"></i>130.8 µs</div><div class="bar f"><i style="--w:92"></i>VoltDB 4.2 ms</div></div><span class="x">32.17×</span></div>
-<div class="brow"><span class="q">Catalog, 100,000 records</span><div class="bars"><div class="bar"><i style="--w:4"></i>3.2 ms</div><div class="bar f"><i style="--w:92"></i>VoltDB 34.8 ms</div></div><span class="x">10.76×</span></div>
-<div class="brow"><span class="q">Retail, 3,788 records</span><div class="bars"><div class="bar"><i style="--w:4"></i>23.5 µs</div><div class="bar f"><i style="--w:92"></i>VoltDB 5.0 ms</div></div><span class="x">211.76×</span></div>
-<div class="brow"><span class="q">Schedule, 10,000 records</span><div class="bars"><div class="bar"><i style="--w:4"></i>234.4 µs</div><div class="bar f"><i style="--w:92"></i>VoltDB 5.7 ms</div></div><span class="x">24.15×</span></div>
-<div class="brow"><span class="q">Schedule, 100,000 records</span><div class="bars"><div class="bar"><i style="--w:4"></i>4.5 ms</div><div class="bar f"><i style="--w:92"></i>VoltDB 67.6 ms</div></div><span class="x">14.92×</span></div>
-</div>
-
-<ul class="icon-list">
-<li><span class="icon-tile"><span class="i i-database"></span></span><div><b>Untuned procedures lose everywhere too</b>Against VoltDB's generic ad-hoc procedures Kiara won every dataset, from 12× to 1,500× on the retail workload.</div></li>
-<li><span class="icon-tile"><span class="i i-compass"></span></span><div><b>Read the VoltDB numbers with care</b>The 2.0.17 host runs the x86-64 VoltDB server under Rosetta emulation, which slows VoltDB down; the like-for-like 2.0.16 comparison is in the published report.</div></li>
-</ul>
-
-<p class="source-note">Source: <a href="https://github.com/kapoorlabs/kiara-demo/tree/kapoor-labs-benchmark-rerun-2-0-17/docs">KapoorLabs SQL benchmark on GitHub</a>. Kiara 2.0.17 on Apple M5 Ultra, Docker-pinned JDK 21 harness, 5 forks × 5 datasets, median p50 of validated scenarios; SQLite 3.53.4 and VoltDB 10.1.1 in Docker. Your results will differ.</p>
-
 ## Built from a research paper. Tested like infrastructure.
 
 <div class="stats">
