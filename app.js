@@ -76,6 +76,13 @@ const pageCatalog = [
     aliases: ["06-project-kiara-db.md", "project-kiara-db.md"]
   },
   {
+    route: "/projects/kiara-site-search",
+    file: "17-project-kiara-site-search.md",
+    label: "Kiara Site Search",
+    subtitle: "Open-source documentation search and a local MCP server powered by Kiara.",
+    aliases: ["17-project-kiara-site-search.md", "project-kiara-site-search.md"]
+  },
+  {
     route: "/projects/agent-alina",
     file: "07-project-agent-alina.md",
     label: "Agent Alina",

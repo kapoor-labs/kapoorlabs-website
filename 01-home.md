@@ -31,6 +31,13 @@ permalink: /
 <ul class="metrics"><li><b>−60%</b> P95 latency</li><li>Won <b>16/16</b> benchmarks vs Fuse.js</li><li>Peer-reviewed</li></ul>
 <span class="card-more">See outcomes <span class="i i-arrow-right"></span></span>
 </a>
+<a class="card" href="#/projects/kiara-site-search">
+<span class="card-top"><span class="icon-tile"><span class="i i-search"></span></span><span class="card-org">Open source · AI agents</span></span>
+<h3>Kiara Site Search</h3>
+<p>Documentation search and a local MCP server powered by Kiara.</p>
+<ul class="metrics"><li>Markdown &amp; HTML</li><li>Matching passages with line numbers</li></ul>
+<span class="card-more">Explore the project <span class="i i-arrow-right"></span></span>
+</a>
 <a class="card" href="#/projects/agent-alina">
 <span class="card-top"><span class="icon-tile"><span class="i i-message-square"></span></span><span class="card-org">Priceline · 2017–2020</span></span>
 <h3>Agent Alina</h3>
