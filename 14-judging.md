@@ -7,6 +7,13 @@ layout: page
 ## Events judged
 
 <div class="cards two-up">
+<a class="card" href="https://merryshipmas.com/">
+<span class="card-top"><span class="icon-tile"><span class="i i-code"></span></span><span class="card-org">Judge · Merry Shipmas</span></span>
+<h3>Merry Shipmas</h3>
+<p>I judged this global, week-long hackathon focused on shipping an app and finding its first real users. Builders launched publicly, exchanged feedback and demonstrated progress from their starting point, with real outside users contributing to the score.</p>
+<ul class="metrics"><li>Shipping · progress · real users</li><li>Online worldwide &amp; local hubs</li></ul>
+<span class="card-more">Event page <span class="i i-arrow-right"></span></span>
+</a>
 <a class="card" href="https://www.uatech.today/from-first-pitch-to-final-call-inside-venture-night-san-francisco/">
 <span class="card-top"><span class="icon-tile navy"><span class="i i-rocket"></span></span><span class="card-org">Qualification Jury · Tech Embassy &amp; UAtech</span></span>
 <h3>Venture Night San Francisco · TechCrunch Disrupt</h3>
@@ -74,6 +81,6 @@ layout: page
 <li>Analog Devices</li>
 </ul>
 
-<p class="source-note">Public sources: <a href="https://techembassy.org/series/venture-night/jury/anuj-kapoor/">Tech Embassy jury profile</a> · <a href="https://www.uatech.today/jury-preview-uatech-venture-night-fall-2026-season/">UAtech jury preview</a> · <a href="https://luma.com/VentureNight_SF">Venture Night SF</a> · <a href="https://dogfoodhack.com/#about">DOGFOOD</a> · <a href="https://speeddemon.dev/">Speed Demon</a>. Invitations, certificates and evaluation protocols are available on request.</p>
+<p class="source-note">Public sources: <a href="https://merryshipmas.com/">Merry Shipmas</a> · <a href="https://techembassy.org/series/venture-night/jury/anuj-kapoor/">Tech Embassy jury profile</a> · <a href="https://www.uatech.today/jury-preview-uatech-venture-night-fall-2026-season/">UAtech jury preview</a> · <a href="https://luma.com/VentureNight_SF">Venture Night SF</a> · <a href="https://dogfoodhack.com/#about">DOGFOOD</a> · <a href="https://speeddemon.dev/">Speed Demon</a>. Invitations, certificates and evaluation protocols are available on request.</p>
 
 <div class="cta-row"><a class="btn primary" href="#/contact">Invite me to judge</a><a class="btn line" href="#/publications">Publications</a></div>
