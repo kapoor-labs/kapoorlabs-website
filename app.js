@@ -520,7 +520,10 @@ function routeKicker(route) {
   return "Portfolio";
 }
 
+let routeRenderId = 0;
+
 async function renderRoute(route) {
+  const renderId = ++routeRenderId;
   const page = routeMap.get(route) || routeMap.get("/");
   if (!page) {
     return;
@@ -536,6 +539,9 @@ async function renderRoute(route) {
 
   try {
     const rawMarkdown = await fetchMarkdown(page.file);
+    if (renderId !== routeRenderId) {
+      return;
+    }
     const { frontMatter, markdown } = stripFrontMatter(rawMarkdown);
     const derivedTitle = page.useContentTitle ? extractFirstLineTitle(markdown) : "";
     const parsedHtml = marked.parse(markdown, {
@@ -556,6 +562,9 @@ async function renderRoute(route) {
     activateNav(page.route);
     animateContent();
   } catch (error) {
+    if (renderId !== routeRenderId) {
+      return;
+    }
     nodes.content.innerHTML =
       '<p class="error">This page is not available right now. Please check file paths and try again.</p>';
     console.error(error);
