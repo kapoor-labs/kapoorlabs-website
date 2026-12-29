@@ -2160,6 +2160,10 @@ body.reading-mode .blog-toc.is-visible {
     transform: translateY(0);
   }
 
+  .site-nav:not(.is-open) .nav-menu {
+    visibility: hidden;
+  }
+
   .site-nav > a,
   .nav-menu a {
     padding: 10px 12px;
