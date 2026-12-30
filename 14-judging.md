@@ -7,6 +7,13 @@ layout: page
 ## Events judged
 
 <div class="cards two-up">
+<a class="card" href="https://agentwarehack.com/">
+<span class="card-top"><span class="icon-tile"><span class="i i-bot"></span></span><span class="card-org">Judge · Hackathon Raptors · Online</span></span>
+<h3>Agentware 2026</h3>
+<p>A 72-hour hackathon for AI agents that complete real work without a human in the loop. I reviewed seven finalist projects, assessing autonomy, usefulness, reliability, engineering and demos, alongside safety features.</p>
+<ul class="metrics"><li><b>7</b> finalist projects reviewed</li><li>AI agents · reliability · safety</li></ul>
+<span class="card-more">Event page <span class="i i-arrow-right"></span></span>
+</a>
 <a class="card" href="https://merryshipmas.com/">
 <span class="card-top"><span class="icon-tile"><span class="i i-code"></span></span><span class="card-org">Judge · Merry Shipmas</span></span>
 <h3>Merry Shipmas</h3>
@@ -81,6 +88,6 @@ layout: page
 <li>Analog Devices</li>
 </ul>
 
-<p class="source-note">Public sources: <a href="https://merryshipmas.com/">Merry Shipmas</a> · <a href="https://techembassy.org/series/venture-night/jury/anuj-kapoor/">Tech Embassy jury profile</a> · <a href="https://www.uatech.today/jury-preview-uatech-venture-night-fall-2026-season/">UAtech jury preview</a> · <a href="https://luma.com/VentureNight_SF">Venture Night SF</a> · <a href="https://dogfoodhack.com/#about">DOGFOOD</a> · <a href="https://speeddemon.dev/">Speed Demon</a>. Invitations, certificates and evaluation protocols are available on request.</p>
+<p class="source-note">Public sources: <a href="https://agentwarehack.com/">Agentware</a> · <a href="https://merryshipmas.com/">Merry Shipmas</a> · <a href="https://techembassy.org/series/venture-night/jury/anuj-kapoor/">Tech Embassy jury profile</a> · <a href="https://www.uatech.today/jury-preview-uatech-venture-night-fall-2026-season/">UAtech jury preview</a> · <a href="https://luma.com/VentureNight_SF">Venture Night SF</a> · <a href="https://dogfoodhack.com/#about">DOGFOOD</a> · <a href="https://speeddemon.dev/">Speed Demon</a>. Invitations, certificates and evaluation protocols are available on request.</p>
 
 <div class="cta-row"><a class="btn primary" href="#/contact">Invite me to judge</a><a class="btn line" href="#/publications">Publications</a></div>
